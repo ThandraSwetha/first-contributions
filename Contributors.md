@@ -2,6 +2,8 @@
 - Tarun S. (https://github.com/Tarun-246)
 - Sanjay Kumar (https://github.com/sunny0205)
 # Contributors
+
+-[Thandra Swetha] (https://github.com/ThandraSwetha)
 - [Sagar Maurya](https://github.com/SagarXCode)
 [Diya](https://github.com/niat-web)
  [Nina Auld](https://github.com/auldn)
